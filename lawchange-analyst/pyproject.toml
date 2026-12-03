@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lawchange-analyst"
+version = "0.1.0"
+description = "India-focused legal document versioning and MCP integration starter"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp>=1.26,<2",
+  "python-dotenv>=1.0",
+  "requests>=2.31",
+  "pypdf>=5.0",
+  "streamlit>=1.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[tool.setuptools.packages.find]
+include = ["lawchange*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

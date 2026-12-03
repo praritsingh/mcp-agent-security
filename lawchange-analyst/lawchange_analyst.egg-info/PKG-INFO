@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: lawchange-analyst
+Version: 0.1.0
+Summary: India-focused legal document versioning and MCP integration starter
+Requires-Python: >=3.11
+Requires-Dist: mcp<2,>=1.26
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: requests>=2.31
+Requires-Dist: pypdf>=5.0
+Requires-Dist: streamlit>=1.40
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.24; extra == "dev"
